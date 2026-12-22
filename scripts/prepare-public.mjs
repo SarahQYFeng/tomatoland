@@ -32,11 +32,11 @@ ensureDir(PUBLIC);
 
 linkOrCopy(path.join(ROOT, 'assets'), path.join(PUBLIC, 'assets'));
 
-for (const file of ['archive.css', 'about.css', 'CNAME', '.nojekyll']) {
+for (const file of ['CNAME', '.nojekyll']) {
   copyFile(path.join(ROOT, file), path.join(PUBLIC, file));
 }
 
-for (const file of ['style.css', 'work.css']) {
+for (const file of ['style.css', 'work.css', 'archive.css', 'about.css']) {
   copyFile(path.join(ROOT, 'site-assets', file), path.join(PUBLIC, file));
 }
 
