@@ -1,26 +1,7 @@
 ---
-import SiteHeader from '../../../components/SiteHeader.astro';
+import ProjectLayout from '../../../layouts/ProjectLayout.astro';
 ---
-<!DOCTYPE html>
-<html lang="zh">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOMATOLAND</title>
-    <meta name="author" content="Sarah Feng">
-    <meta name="keywords" content="Graphic Design, Portfolio, Web Design">
-    <meta name="description" content="Hi human, welcome to TOMATOLAND.">
-    <meta property="og:url" content="">
-    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio">
-    <meta property="og:description" content="Sarah Feng's portfolio">
-    <meta property="og:image" content="../../assets/meta/opengraph.jpg">
-    <link rel="icon" type="image/png" href="../../assets/meta/favicon2.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <SiteHeader base="../../" />
-
-<div id="detail_container">
+<ProjectLayout footer="Advised by Gabriel Drozdov">
         <img class="images" src="APP UI.png" alt="UI design" />
         <div class="project-info">
             <div class="project-meta">
@@ -88,19 +69,5 @@ import SiteHeader from '../../../components/SiteHeader.astro';
             Your browser does not support the video tag.
         </video>
         
-    </div>
-
-    <div class="text-footer">
-        <p class="info">Advised by Gabriel Drozdov</p>
-    </div>
-
-    <p><br /></p>
-
-    <a href="../../index.html" id="top-button">
-        <img class="png-default" src="../../assets/meta/home.png" alt="Home Button" />
-        <img class="png-hover" src="../../assets/meta/home_hover.png" alt="Home Button Hover" />
-    </a>
-    <script is:inline src="../../work-media.js"></script>
-    <script is:inline src="../../transition.js"></script>
-</body>
-</html>
+    
+</ProjectLayout>

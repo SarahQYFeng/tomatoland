@@ -1,34 +1,20 @@
 ---
-import SiteHeader from '../../../components/SiteHeader.astro';
+import HtmlComment from '../../../components/HtmlComment.astro';
+
+import ProjectLayout from '../../../layouts/ProjectLayout.astro';
 ---
-<!DOCTYPE html>
-<html lang="zh">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOMATOLAND</title>
-    <meta name="author" content="Sarah Feng">
-    <meta name="keywords" content="Graphic Design, Portfolio, Web Design">
-    <meta name="description" content="Hi human, welcome to TOMATOLAND.">
-    <meta property="og:url" content="">
-    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio">
-    <meta property="og:description" content="Sarah Feng's portfolio">
-    <meta property="og:image" content="../../assets/meta/opengraph.jpg">
-    <link rel="icon" type="image/png" href="../../assets/meta/favicon2.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <SiteHeader base="../../" />
-
-<!-- <div class="text-wrapper">
+<ProjectLayout footer="Advised by Tom Wedell">
+  <Fragment slot="before">
+<HtmlComment html={`<!-- <div class="text-wrapper">
         <p class="info">Knoll Workplace Research Library<br />Spring 2025<br />Branding</p>
-    </div> -->
+    </div> -->`} />
 
-    <!-- <div class="description">
+    <HtmlComment html={`<!-- <div class="description">
         <p class="info">Knoll invites you to look with, and into the eyes of professional researchers in Knoll Workplace Research Library. This rebrand emphasized Knoll as a “telescope of human oriented design” with the main character “K” in the shape of pinhole imaging.</p>
-    </div> -->
+    </div> -->`} />
 
-    <div id="detail_container">
+    
+  </Fragment>
         <video class="myVideo" src="motionlogo_w__fvbgm.mp4" autoplay loop muted controls>
             Your browser does not support the video tag.
         </video>
@@ -77,21 +63,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
         <img class="images" src="assets1.png" alt="Knoll WRL Assests" />
         <img class="images" src="Recraft_Robot.png" alt="Character Rigging" />
         <img class="images" src="Screenshot Rigging.png" alt="Character Rigging" />
-        <!-- <img class="images" src="knoll presentation-13.png" alt="Knoll WRL Billboard" /> -->
+        <HtmlComment html={`<!-- <img class="images" src="knoll presentation-13.png" alt="Knoll WRL Billboard" /> -->`} />
         
-    </div>
-
-    <div class="text-footer">
-        <p class="info">Advised by Tom Wedell</p>
-    </div>
-
-    <p><br /></p>
-
-    <a href="../../index.html" id="top-button">
-        <img class="png-default" src="../../assets/meta/home.png" alt="Home Button" />
-        <img class="png-hover" src="../../assets/meta/home_hover.png" alt="Home Button Hover" />
-    </a>
-    <script is:inline src="../../work-media.js"></script>
-    <script is:inline src="../../transition.js"></script>
-</body>
-</html>
+    
+</ProjectLayout>

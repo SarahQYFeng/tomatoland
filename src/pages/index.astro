@@ -1,43 +1,24 @@
 ---
-import SiteHeader from '../components/SiteHeader.astro';
+import HtmlComment from '../components/HtmlComment.astro';
+
+import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeCard from '../components/HomeCard.astro';
 import cards from '../data/home-cards.json';
 ---
-<!DOCTYPE html>
-<html lang="zh">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TOMATOLAND</title>
+<BaseLayout stylesheet="style.css">
+  <HtmlComment html={`<!-- 作品格子 -->`} />
+  <div id="container" class="works-container">
+    {cards.map((card) => <HomeCard card={card} />)}
+  </div>
 
-    <meta name="author" content="Sarah Feng" />
-    <meta name="keywords" content="Graphic Design, Portfolio, Web Design" />
-    <meta name="description" content="Hi human, welcome to TOMATOLAND." />
-    <meta property="og:url" content="" />
-    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio" />
-    <meta property="og:description" content="Sarah Feng's portfolio" />
-    <meta property="og:image" content="assets/meta/opengraph.jpg" />
+  <HtmlComment html={`<!-- 番茄雨 -->`} />
+  <div id="rain-container"></div>
 
-    <link rel="icon" type="image/png" href="assets/meta/favicon2.png" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-
-  <body>
-    <SiteHeader />
-
-    <!-- 作品格子 -->
-    <div id="container" class="works-container">
-      {cards.map((card) => <HomeCard card={card} />)}
-    </div>
-
-    <!-- 番茄雨 -->
-    <div id="rain-container"></div>
-
+  <Fragment slot="scripts">
     <script is:inline src="node_modules/gsap/dist/gsap.min.js"></script>
     <script is:inline src="node_modules/gsap/dist/SplitText.min.js"></script>
     <script is:inline src="node_modules/gsap/dist/ScrambleTextPlugin.min.js"></script>
     <script is:inline src="script.js"></script>
     <script is:inline src="home-media.js"></script>
-    <script is:inline src="transition.js"></script>
-  </body>
-</html>
+  </Fragment>
+</BaseLayout>

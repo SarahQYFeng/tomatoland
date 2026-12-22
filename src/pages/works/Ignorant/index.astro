@@ -1,33 +1,20 @@
 ---
-import SiteHeader from '../../../components/SiteHeader.astro';
+import HtmlComment from '../../../components/HtmlComment.astro';
+
+import ProjectLayout from '../../../layouts/ProjectLayout.astro';
 ---
-<!DOCTYPE html>
-<html lang="zh">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOMATOLAND</title>
-    <meta name="author" content="Sarah Feng">
-    <meta name="keywords" content="Graphic Design, Portfolio, Web Design">
-    <meta name="description" content="Hi human, welcome to TOMATOLAND.">
-    <meta property="og:url" content="">
-    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio">
-    <meta property="og:description" content="Sarah Feng's portfolio">
-    <meta property="og:image" content="../../assets/meta/opengraph.jpg">
-    <link rel="icon" type="image/png" href="../../assets/meta/favicon2.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <SiteHeader base="../../" />
-<!-- <div class="header-info">
+<ProjectLayout footer="Advised by Min Hee Lee">
+  <Fragment slot="before">
+<HtmlComment html={`<!-- <div class="header-info">
             <p class="info">Ignorant 404<br>Fall 2024<br>Fictional Magazine & Web Design</p>
-        </div> -->
-<!-- 
+        </div> -->`} />
+<HtmlComment html={`<!-- 
     <div class="description">
         <p class="info">The digital world is a cup of Zombie, please remain sober. As new technology like AI becomes the most discussed topic recently, I think people should remain vigilant about using them. This project is a fictional magazine IGNORANT designed to publish articles providing new arguments about the digital world.</p>
-    </div> -->
+    </div> -->`} />
 
-    <div id="detail_container">
+    
+  </Fragment>
         <img class="images" src="Cover.png" alt="Fictional Publication Design" />
         <div class="project-info">
             <div class="project-meta">
@@ -48,19 +35,5 @@ import SiteHeader from '../../../components/SiteHeader.astro';
         <a href="https://sarahqyfeng.github.io/IGNORANT/index.html">
             <img class="images" src="mockup2.png" alt="Website Design" style="cursor: url('../../assets/meta/cursor_hover.png') 16 16, auto" />
         </a> 
-    </div>
-
-    <div class="text-footer">
-        <p class="info">Advised by Min Hee Lee</p>
-    </div>
-
-    <p><br /></p>
-
-    <a href="../../index.html" id="top-button">
-        <img class="png-default" src="../../assets/meta/home.png" alt="Home Button" />
-        <img class="png-hover" src="../../assets/meta/home_hover.png" alt="Home Button Hover" />
-    </a>
-    <script is:inline src="../../work-media.js"></script>
-    <script is:inline src="../../transition.js"></script>
-</body>
-</html>
+    
+</ProjectLayout>

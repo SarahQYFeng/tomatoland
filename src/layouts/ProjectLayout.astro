@@ -1,0 +1,18 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import WorkChrome from '../components/WorkChrome.astro';
+
+interface Props {
+  footer: string;
+}
+
+const { footer } = Astro.props;
+---
+<BaseLayout base="../../" stylesheet="style.css" transitionSrc="../../transition.js">
+  <slot name="before" />
+  <div id="detail_container">
+    <slot />
+  </div>
+  <WorkChrome footer={footer} />
+  <script is:inline src="../../work-media.js"></script>
+</BaseLayout>

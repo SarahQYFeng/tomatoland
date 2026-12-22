@@ -1,30 +1,16 @@
 ---
-import SiteHeader from '../../../components/SiteHeader.astro';
+import HtmlComment from '../../../components/HtmlComment.astro';
+
+import ProjectLayout from '../../../layouts/ProjectLayout.astro';
 ---
-<!DOCTYPE html>
-<html lang="zh">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOMATOLAND</title>
-    <meta name="author" content="Sarah Feng">
-    <meta name="keywords" content="Graphic Design, Portfolio, Web Design">
-    <meta name="description" content="Hi human, welcome to TOMATOLAND.">
-    <meta property="og:url" content="">
-    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio">
-    <meta property="og:description" content="Sarah Feng's portfolio">
-    <meta property="og:image" content="../../assets/meta/opengraph.jpg">
-    <link rel="icon" type="image/png" href="../../assets/meta/favicon2.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <SiteHeader base="../../" />
-
-<!-- <div class="description">
+<ProjectLayout footer="Advised by Nancy Skolos">
+  <Fragment slot="before">
+<HtmlComment html={`<!-- <div class="description">
         <p class="info">As a big fan of Hikaru Utada, I designed a CD package for my favorite album of hers: Fantome. In this album, I heard the life force contained in the silence and the courage to say goodbye to the past and pick up life again.</p>
-    </div> -->
+    </div> -->`} />
 
-    <div id="detail_container">
+    
+  </Fragment>
         <img class="images" src="all.png" alt="Fantome CD Package" />
         <div class="project-info">
             <div class="project-meta">
@@ -43,19 +29,5 @@ import SiteHeader from '../../../components/SiteHeader.astro';
         <img class="images" src="songsPanel.png" alt="Fantome CD Package" />
         <img class="images" src="grass_cd.png" alt="CD Photograph" />
         <img class="images" src="sketch.png" alt="Sketch" />
-    </div>
-
-    <div class="text-footer">
-        <p class="info">Advised by Nancy Skolos</p>
-    </div>
-
-    <p><br /></p>
-
-    <a href="../../index.html" id="top-button">
-        <img class="png-default" src="../../assets/meta/home.png" alt="Home Button" />
-        <img class="png-hover" src="../../assets/meta/home_hover.png" alt="Home Button Hover" />
-    </a>
-    <script is:inline src="../../work-media.js"></script>
-    <script is:inline src="../../transition.js"></script>
-</body>
-</html>
+    
+</ProjectLayout>
