@@ -1,24 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { listWorkPages } from './work-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const PUBLIC = path.join(ROOT, 'public');
-const WORKS = [
-  'gaia',
-  'starlight',
-  '1meter',
-  'knoll',
-  'pyiff',
-  'allcaps',
-  'pingyao',
-  'Ignorant',
-  'vocalGroups',
-  'CD',
-  'interview',
-  'greentopia',
-  'Merry',
-  'dinamo',
-];
+const WORKS = listWorkPages();
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -39,29 +25,30 @@ function linkOrCopy(from, to) {
   }
 }
 
+if (fs.existsSync(PUBLIC)) {
+  fs.rmSync(PUBLIC, { recursive: true, force: true });
+}
 ensureDir(PUBLIC);
 
 linkOrCopy(path.join(ROOT, 'assets'), path.join(PUBLIC, 'assets'));
 
+for (const file of ['archive.css', 'about.css', 'CNAME', '.nojekyll']) {
+  copyFile(path.join(ROOT, file), path.join(PUBLIC, file));
+}
+
+for (const file of ['style.css', 'work.css']) {
+  copyFile(path.join(ROOT, 'site-assets', file), path.join(PUBLIC, file));
+}
+
 for (const file of [
-  'style.css',
-  'archive.css',
-  'about.css',
   'script.js',
   'archive.js',
   'about.js',
   'transition.js',
-  'CNAME',
-  '.nojekyll',
+  'work-media.js',
+  'home-media.js',
 ]) {
-  copyFile(path.join(ROOT, file), path.join(PUBLIC, file));
-}
-
-for (const file of ['style.css', 'work.css', 'transition.js', 'work-media.js', 'home-media.js']) {
-  const migrated = path.join(ROOT, 'site-assets', file);
-  if (fs.existsSync(migrated)) {
-    copyFile(migrated, path.join(PUBLIC, file));
-  }
+  copyFile(path.join(ROOT, 'src/scripts', file), path.join(PUBLIC, file));
 }
 
 const gsapFiles = [
@@ -80,17 +67,11 @@ for (const work of WORKS) {
   const srcDir = path.join(ROOT, 'works', work);
   const destDir = path.join(PUBLIC, 'works', work);
   ensureDir(destDir);
-  const migrated = fs.existsSync(path.join(ROOT, 'src/pages/works', work, 'index.astro'));
   for (const entry of fs.readdirSync(srcDir)) {
     if (entry === '.DS_Store') continue;
+    if (entry === 'index.html' || entry === 'style.css' || entry === 'script.js') continue;
     const from = path.join(srcDir, entry);
     const to = path.join(destDir, entry);
-    if (migrated && (entry === 'index.html' || entry === 'style.css' || entry === 'script.js')) {
-      if (entry === 'script.js') {
-        copyFile(from, to);
-      }
-      continue;
-    }
     if (fs.statSync(from).isDirectory()) {
       linkOrCopy(from, to);
     } else if (/\.(html|css|js)$/i.test(entry)) {

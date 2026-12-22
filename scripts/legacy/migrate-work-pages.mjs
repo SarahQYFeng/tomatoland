@@ -1,7 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
+if (!process.argv.includes('--overwrite-astro-pages')) {
+  throw new Error('Refusing to overwrite maintained Astro pages. This one-time migrator is archived.');
+}
 const WORKS = [
   'gaia',
   'starlight',

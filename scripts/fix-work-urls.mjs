@@ -1,23 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { listWorkPages } from './work-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const WORKS = [
-  'gaia',
-  'starlight',
-  '1meter',
-  'knoll',
-  'pyiff',
-  'allcaps',
-  'pingyao',
-  'Ignorant',
-  'vocalGroups',
-  'CD',
-  'interview',
-  'greentopia',
-  'Merry',
-  'dinamo',
-];
+const WORKS = listWorkPages();
 
 for (const work of WORKS) {
   const generated = path.join(ROOT, 'dist/works', `${work}.html`);
