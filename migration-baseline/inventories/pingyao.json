@@ -1,0 +1,310 @@
+{
+  "source": "works/pingyao/index.html",
+  "visible_item_count": 23,
+  "all_item_count": 35,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Pingyao Ancient City Rebrand",
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Brand Identity / Book Design",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Fall 2025",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "This project rebrands Pingyao Ancient City, a UNESCO World Heritage site in Shanxi, China. I translated the textures of the old city, weathered brick and lattice windows, into a modern visual language. The identity is fully bilingual in Chinese and English, so that Pingyao’s culture can travel beyond its city walls and reach a global audience.",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 25
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "poster.png",
+      "alt": "Pingyao Branding Poster",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 26
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Designing the Booklet",
+      "link": "",
+      "index": 27
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "While making the promotional booklet, I came across The World Cultural Relics PINGYAO: AN ANCIENT CITY by Hei Ming. The black-and-white photographs in the booklet are taken from it. In his photographs, the people who live here are vivid and full of life. They are what keep this ancient city alive.",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "bookscan.png",
+      "alt": "More images of the book",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "scanning.png",
+      "alt": "Scanning the Book",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Doug Scott",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 33
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 34
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 35
+    }
+  ],
+  "hidden_comments": []
+}

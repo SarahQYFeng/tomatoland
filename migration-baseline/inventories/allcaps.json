@@ -1,0 +1,579 @@
+{
+  "source": "works/allcaps/index.html",
+  "visible_item_count": 51,
+  "all_item_count": 63,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "APP UI.png",
+      "alt": "UI design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "All CAPS",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "App Design / UIUX / Motion Graphics / Variable Typeface design",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Spring 2025",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "ALL CAPS is a caps-only shopping platform designed to create a more personalized and comfortable cap shopping experience. Many existing shopping platforms provide little information about cap fit and sizing, making it difficult for users to know whether a cap will actually be comfortable before purchasing. ALL CAPS aims to address this gap by helping users better understand fit and find caps that match their head shape.",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "span",
+      "class": "",
+      "style": "font-weight: 900;",
+      "text": "Problem:",
+      "link": "",
+      "index": 26
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Finding a cap that fits comfortably is difficult because most shopping platforms lack clear information about sizing and head shape.",
+      "link": "",
+      "index": 27
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "purchaseMock.png",
+      "alt": "UI design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "all.png",
+      "alt": "UI design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "User Interview & Research",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "The idea for began with my own difficulty finding a cap that fits comfortably without pressing on the forehead. To understand whether this was a personal issue or a broader problem, I conducted interviews with multiple cap wearers. Many shared similar frustrations: hats often feel too tight, sizing information is unclear, and it is difficult to predict how a cap will actually fit when shopping online. These conversations revealed that finding a well-fitting cap is a common and unresolved problem.",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Further research showed that more than 40% of adults struggle to find hats that fit properly due to differences in head size and shape. Most hats are sold as one-size-fits-all with incomplete or inconsistent sizing information, making comparison difficult. In addition, product photos and measurements on many shopping platforms do not accurately represent the actual item, often leading to dissatisfaction and poor purchasing experiences.",
+      "link": "",
+      "index": 33
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 34
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "user_profile.png",
+      "alt": "user profile",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 35
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "intro.png",
+      "alt": "intro pages",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 36
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Solutions",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "span",
+      "class": "",
+      "style": "font-weight: 900;",
+      "text": "1. Head Scan & Fit Filtering",
+      "link": "",
+      "index": 38
+    },
+    {
+      "type": "break",
+      "group": "project-info",
+      "tag": "br",
+      "index": 39
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "The app begins with a 3D scan of the user’s head, generating detailed measurements and fit labels. These data points allow users to quickly filter hats that match their specific head shape and size.",
+      "link": "",
+      "index": 40
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "span",
+      "class": "",
+      "style": "font-weight: 900;",
+      "text": "2. Transparent Product Information",
+      "link": "",
+      "index": 41
+    },
+    {
+      "type": "break",
+      "group": "project-info",
+      "tag": "br",
+      "index": 42
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "All merchants on the platform are required to provide complete sizing specifications. A professional review team evaluates newly listed products and assigns certification levels using Liddo icons, helping users make more confident purchasing decisions.",
+      "link": "",
+      "index": 43
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "span",
+      "class": "",
+      "style": "font-weight: 900;",
+      "text": "3. AI Search & Community Knowledge",
+      "link": "",
+      "index": 44
+    },
+    {
+      "type": "break",
+      "group": "project-info",
+      "tag": "br",
+      "index": 45
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "An AI-powered search engine answers questions related to ill-fitting caps. Users can also share experiences and solutions through comments, gradually building a community-driven knowledge base for cap fit and comfort.",
+      "link": "",
+      "index": 46
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 47
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "introM.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 48
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 49
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "faceScan.png",
+      "alt": "face scan function",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 50
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "allcapsM.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 51
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 52
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "searchMock.png",
+      "alt": "mockup",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 53
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "icon mockup.png",
+      "alt": "app button",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 54
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Custom Variable Typeface",
+      "link": "",
+      "index": 55
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "ALL- CAPS is a double entendre: it refers both to “all capital letters” and “all caps” as in baseball caps. This dual meaning is echoed in the custom variable typeface I designed for the app — a fully uppercase font whose letterforms subtly incorporate cap-like silhouettes, creating a cohesive connection between the app’s name and its visual identity.",
+      "link": "",
+      "index": 56
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 57
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "allcapsType.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 58
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 59
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Gabriel Drozdov",
+      "link": "",
+      "index": 60
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 61
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 62
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 63
+    }
+  ],
+  "hidden_comments": []
+}

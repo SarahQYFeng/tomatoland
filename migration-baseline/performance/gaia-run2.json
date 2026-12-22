@@ -1,0 +1,285 @@
+{
+  "page": "gaia",
+  "run": 2,
+  "url": "/works/gaia/index.html",
+  "overlayMs": 922,
+  "wallMs": 6123,
+  "metrics": {
+    "lcp": 1248,
+    "cls": 0.000015018834662208505,
+    "overlayOpacity": "0",
+    "heroVisible": true,
+    "readyState": "complete"
+  },
+  "requestCount": 38,
+  "mediaRequestCount": 32,
+  "mediaTransferBytes": 48613588,
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/index.html",
+      "type": "document",
+      "status": 200,
+      "encoded": 6554,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/style.css",
+      "type": "stylesheet",
+      "status": 200,
+      "encoded": 4767,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-grey.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73461,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-hover.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73415,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/titlepage.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 4099829,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/new_home.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1424726,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/map1.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1348771,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/map2.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1101995,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/combat_me.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1109379,
+      "fromCache": false
+    },
+    {
+      "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik05OCw0OXY0Yy0yNC45LDAtNDUsMjAuMS00NSw0NQoJYzAsMTgsMTAuNiwzMy42LDI1LjksNDAuOGwtMS43LDMuNmMwLjEsMCwwLjIsMC4xLDAuMywwLjFjLTAuMSwwLTAuMi0wLjEtMC4zLTAuMWwwLDBDNjAuNSwxMzQuNSw0OSwxMTcuNiw0OSw5OAoJQzQ5LDcwLjksNzAuOSw0OSw5OCw0OXoiLz4KPC9zdmc+Cg==",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDE5LjIuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAxOTYgMTk2IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxOTYgMTk2OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNDcsOThjMCwxOS42LTExLjUsMzYuNS0yOC4yLDQ0LjRsMCwwYy0wLjEsMC0wLjIsMC4xLTAuMywwLjEKCWMwLjEsMCwwLjItMC4xLDAuMy0wLjFsLTEuNy0zLjZDMTMyLjQsMTMxLjYsMTQzLDExNiwxNDMsOThjMC0yNC45LTIwLjEtNDUtNDUtNDV2LTRDMTI1LjEsNDksMTQ3LDcwLjksMTQ3LDk4eiIvPgo8L3N2Zz4K",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgMjQgMjQiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDI1NSAyNTU7IiB4bWw6c3BhY2U9InByZXNlcnZlIiBmaWxsPSJXaW5kb3ciPgo8Zz4KCTxjaXJjbGUgY3g9IjEyIiBjeT0iNiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMiIvPgo8L2c+Cjwvc3ZnPgo=",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/combat_enemy.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1137066,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/mindmap.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 247932,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/save.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 762977,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/sketch.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1428736,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/prev_bg.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 677636,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/home.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 5321416,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/invention.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 882696,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/transport.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 820263,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/sciencetree.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 3350257,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/motion_screenshot.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 110861,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/playtest.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 9430713,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/home.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2788,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/home_hover.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2811,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/prev_nav.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 2970484,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/prev_3dprint.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 1270237,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/now_progress.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 10963783,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/fonts/GTPlanar-Regular.otf",
+      "type": "font",
+      "status": 200,
+      "encoded": 114620,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/fonts/GTPlanar-Light.otf",
+      "type": "font",
+      "status": 200,
+      "encoded": 113080,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/cursor.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 445,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/transition.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 4658,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/works/gaia/script.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 586,
+      "fromCache": false
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTE2LjUgMTJjMC0xLjc3LTEuMDItMy4yOS0yLjUtNC4wM3YyLjIxbDIuNDUgMi40NWMuMDMtLjIuMDUtLjQxLjA1LS42M3ptMi41IDBjMCAuOTQtLjIgMS44Mi0uNTQgMi42NGwxLjUxIDEuNTFDMjAuNjMgMTQuOTEgMjEgMTMuNSAyMSAxMmMwLTQuMjgtMi45OS03Ljg2LTctOC43N3YyLjA2YzIuODkuODYgNSAzLjU0IDUgNi43MXpNNC4yNyAzTDMgNC4yNyA3LjczIDlIM3Y2aDRsNSA1di02LjczbDQuMjUgNC4yNWMtLjY3LjUyLTEuNDIuOTMtMi4yNSAxLjE4djIuMDZjMS4zOC0uMzEgMi42My0uOTUgMy42OS0xLjgxTDE5LjczIDIxIDIxIDE5LjczbC05LTlMNC4yNyAzek0xMiA0TDkuOTEgNi4wOSAxMiA4LjE4VjR6Ii8+CiAgICA8cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogICAgPHBhdGggZD0iTTcgMTRINXY1aDV2LTJIN3YtM3ptLTItNGgyVjdoM1Y1SDV2NXptMTIgN2gtM3YyaDV2LTVoLTJ2M3pNMTQgNXYyaDN2M2gyVjVoLTV6Ii8+Cjwvc3ZnPgo=",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTYgMTloNFY1SDZ2MTR6bTgtMTR2MTRoNFY1aC00eiIvPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K",
+      "type": "image",
+      "status": 200,
+      "encoded": 0,
+      "fromCache": true
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/favicon2.png",
+      "type": "other",
+      "status": 200,
+      "encoded": 911,
+      "fromCache": false
+    }
+  ]
+}

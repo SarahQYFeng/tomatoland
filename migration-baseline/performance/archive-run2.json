@@ -1,0 +1,250 @@
+{
+  "page": "archive",
+  "run": 2,
+  "url": "/archive.html",
+  "overlayMs": 721,
+  "wallMs": 6045,
+  "metrics": {
+    "lcp": 348,
+    "cls": 0.000014162835433813443,
+    "overlayOpacity": "0",
+    "heroVisible": true,
+    "readyState": "complete"
+  },
+  "requestCount": 33,
+  "mediaRequestCount": 28,
+  "mediaTransferBytes": 208586825,
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8080/archive.html",
+      "type": "document",
+      "status": 200,
+      "encoded": 8949,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/archive.css",
+      "type": "stylesheet",
+      "status": 200,
+      "encoded": 5633,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-hover.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73415,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-grey.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73461,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/ELposter2.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2165695,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/travel_guide.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 284035,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/the%20night%20before%20ripening.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 13341800,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/be%20more%20creative2.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 4019134,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/olympicsMock.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 5049537,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/scans.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 13664824,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/alient.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 10778003,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/pages-gif.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 8262719,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/transition.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 4658,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/archive.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 4072,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/fonts/GTPlanar-Light.otf",
+      "type": "font",
+      "status": 200,
+      "encoded": 113080,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/c4d_WS_A1_ps.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2181648,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/potato_Sarah_Feng.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 4606620,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/cursor.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 445,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/v1WS.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 19122410,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/human.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 620006,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/food-data-animated-poster.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 12962089,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/tea.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 987859,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/green-small.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 11067788,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/face.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 10005335,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/my-voice-is-pink_motion.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 210958,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/air_motion.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 906969,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/poker.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 2839843,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/what-we-see-gif.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 8693776,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/pear.GIF",
+      "type": "image",
+      "status": 200,
+      "encoded": 19273958,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/SalmonSpin.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 28948479,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/tomatoSunset.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 2172482,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/doppelganger.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 26272626,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/favicon2.png",
+      "type": "other",
+      "status": 200,
+      "encoded": 911,
+      "fromCache": false
+    }
+  ]
+}

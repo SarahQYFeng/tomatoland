@@ -1,0 +1,50 @@
+---
+interface MediaItem {
+  tag: string;
+  src: string;
+  class: string;
+  alt: string;
+}
+
+interface Props {
+  card: {
+    classes: string[];
+    href: string;
+    description: string;
+    style: string;
+    media: MediaItem[];
+    commentBefore?: string;
+    commentAfter?: string;
+  };
+}
+
+const { card } = Astro.props;
+const className = card.classes.join(' ');
+---
+<div class={className} style={card.style || undefined} data-description={card.description}>
+  {card.commentBefore ? <Fragment set:html={`<!-- ${card.commentBefore} -->`} /> : null}
+  {card.href ? (
+    <a href={card.href}>
+      {card.media.map((item) =>
+        item.tag === 'video' ? (
+          <video src={item.src} autoplay loop muted>
+            Your browser does not support the video tag.
+          </video>
+        ) : (
+          <img src={item.src} alt={item.alt} />
+        ),
+      )}
+    </a>
+  ) : (
+    card.media.map((item) =>
+      item.tag === 'video' ? (
+        <video src={item.src} autoplay loop muted>
+          Your browser does not support the video tag.
+        </video>
+      ) : (
+        <img src={item.src} alt={item.alt} />
+      ),
+    )
+  )}
+  {card.commentAfter ? <Fragment set:html={`<!-- ${card.commentAfter} -->`} /> : null}
+</div>

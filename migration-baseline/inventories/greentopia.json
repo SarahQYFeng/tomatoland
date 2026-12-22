@@ -1,0 +1,374 @@
+{
+  "source": "works/greentopia/index.html",
+  "visible_item_count": 26,
+  "all_item_count": 40,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "5.jpg",
+      "alt": "Exhibition Photos",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "GREENTOPIA",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Group Project / Exhibition / Motion Graphics / Website Design / Laser Cut",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Fall 2024",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "In this group project, we examined a stereotypical western greenhouse and deconstructed the creation of this Utopia that exoticized the ideal of nature and operates on superficial curation. Through a series of progression, we landed on recreating an exhibition that satires the American gaze. I mainly designed laser cut acrylic boxes as boundaries of the greenhouse’s discipline, and engaged in the curation of this exhibition.Credits: Justin Xiao, Marie You, Nor Wu",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 26
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "GREENTOPIA2.png",
+      "alt": "Exhibition Photos",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 27
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "7.jpg",
+      "alt": "Exhibition Photos",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "GREENTOPI4.png",
+      "alt": "Exhibition Photos",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "laser cut design.png",
+      "alt": "Lasercut Design Printed",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "scanAssets.png",
+      "alt": "Assets",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "GREENTOPIA_Sarah-Feng.png",
+      "alt": "Experimental Poster Design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "link-open",
+      "group": "detail_container",
+      "href": "https://jxiao01.github.io/Greentopia/",
+      "class": "",
+      "style": "",
+      "index": 33
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "website.mp4",
+      "class": "myVideo",
+      "style": "cursor: url('../../assets/meta/cursor_hover.png') 16 16, auto",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": false,
+      "link": "https://jxiao01.github.io/Greentopia/",
+      "index": 34
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "cursor: url('../../assets/meta/cursor_hover.png') 16 16, auto",
+      "text": "Your browser does not support the video tag.",
+      "link": "https://jxiao01.github.io/Greentopia/",
+      "index": 35
+    },
+    {
+      "type": "link-close",
+      "group": "detail_container",
+      "href": "https://jxiao01.github.io/Greentopia/",
+      "index": 36
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Hammett Nurosi",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 38
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 39
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 40
+    }
+  ],
+  "hidden_comments": [
+    {
+      "type": "comment",
+      "group": "header",
+      "hidden": true,
+      "text": "<div class=\"header-info\">\n            <p class=\"info\">GREENTOPIA<br>Fall 2024<br>Exhibition Design<br>Credits: Group project with Justin Xiao, Marie You, Nor Wu</p>\n        </div>"
+    },
+    {
+      "type": "comment",
+      "group": "document",
+      "hidden": true,
+      "text": "<div class=\"description\">\n        <p class=\"info\">In this group project, we examined a stereotypical western greenhouse and deconstructed the creation of this Utopia that exoticized the ideal of nature and operates on superficial curation. Through a series of progression, we landed on recreating an exhibition that satires the American gaze. I mainly designed laser cut acrylic boxes as boundaries of the greenhouse’s discipline, and engaged in the curation of this exhibition.</p>\n    </div>"
+    }
+  ]
+}

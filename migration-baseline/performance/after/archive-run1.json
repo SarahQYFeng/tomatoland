@@ -1,0 +1,38 @@
+{
+  "page": "archive",
+  "run": 1,
+  "overlayMs": 668,
+  "wallMs": 5802,
+  "metrics": {
+    "lcp": 284,
+    "cls": 0.000009682905199759946,
+    "overlayOpacity": "0",
+    "heroVisible": true
+  },
+  "requestCount": 27,
+  "mediaRequestCount": 21,
+  "mediaTransferBytes": 143921150,
+  "mediaUrls": [
+    "/assets/meta/title-grey.png",
+    "/assets/meta/title-hover.png",
+    "/assets/works_home/travel_guide.jpg",
+    "/assets/works_home/ELposter2.png",
+    "/assets/works_home/the%20night%20before%20ripening.png",
+    "/assets/works_home/SalmonSpin.mp4",
+    "/assets/works_home/tomatoSunset.mp4",
+    "/assets/works_home/doppelganger.mp4",
+    "/assets/meta/cursor.png",
+    "/assets/works_home/be%20more%20creative2.jpg",
+    "/assets/works_home/alient.png",
+    "/assets/works_home/pages-gif.gif",
+    "/assets/works_home/tea.gif",
+    "/assets/works_home/potato_Sarah_Feng.png",
+    "/assets/works_home/human.png",
+    "/assets/works_home/face.gif",
+    "/assets/works_home/v1WS.gif",
+    "/assets/works_home/green-small.gif",
+    "/assets/works_home/my-voice-is-pink_motion.gif",
+    "/assets/works_home/air_motion.gif",
+    "/assets/meta/favicon2.png"
+  ]
+}

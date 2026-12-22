@@ -1,0 +1,28 @@
+---
+interface Props {
+  base?: string;
+  variant?: 'default' | 'about';
+  active?: 'about' | 'archive' | '';
+}
+
+const { base = '', variant = 'default', active = '' } = Astro.props;
+const titleDefault = variant === 'about' ? 'assets/meta/title-white.png' : 'assets/meta/title-grey.png';
+const titleHover = variant === 'about' ? 'assets/meta/title-red.png' : 'assets/meta/title-hover.png';
+---
+<header class="site-header">
+  <div class="title">
+    <a href={`${base}index.html`}>
+      <img class="defalt" src={`${base}${titleDefault}`} alt="Sarah Feng" />
+      <img class="hover" src={`${base}${titleHover}`} alt="Sarah Feng" />
+    </a>
+  </div>
+  <nav class="nav-links">
+    <a href={`${base}about.html`} class={active === 'about' ? 'active' : undefined}>About</a>
+    <a href={`${base}archive.html`} class={active === 'archive' ? 'active' : undefined}>Archive</a>
+    <a href="mailto:sarahfengqy@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/sarah-feng-0a6789269/">LinkedIn</a>
+    <a href="https://www.instagram.com/sarahqianyin/">Instagram</a>
+  </nav>
+  <slot />
+</header>
+<div id="page-transition-overlay"></div>

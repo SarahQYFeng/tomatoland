@@ -1,0 +1,362 @@
+{
+  "page": "home",
+  "run": 1,
+  "url": "/index.html",
+  "overlayMs": 735,
+  "wallMs": 6493,
+  "metrics": {
+    "lcp": 600,
+    "cls": 0.00002023487064900549,
+    "overlayOpacity": "0",
+    "heroVisible": true,
+    "readyState": "complete"
+  },
+  "requestCount": 49,
+  "mediaRequestCount": 40,
+  "mediaTransferBytes": 310311127,
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8080/index.html",
+      "type": "document",
+      "status": 200,
+      "encoded": 10900,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/style.css",
+      "type": "stylesheet",
+      "status": 200,
+      "encoded": 9002,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-grey.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73461,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/title-hover.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 73415,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/Knoll.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 5668522,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/skandaBillboard_1.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 10293901,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/allcaps.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2517252,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/nikeacg.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2788328,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/fendi_giftbox2.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 902949,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/fendi_giftbox.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 427867,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/chn.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 6607940,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/coverWsleeve.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 983678,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/TOC.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 814365,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/ignorant.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 1128724,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/falling_gaia.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2437291,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/falling_gaia_home.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1133754,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/jewelry.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 3057478,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/fonts/GTPlanar-Light.otf",
+      "type": "font",
+      "status": 200,
+      "encoded": 113080,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/cursor_tomato_cart.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 421,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/cursor.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 445,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/VGcity%20billboard.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2136901,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/node_modules/gsap/dist/SplitText.min.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 7779,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/node_modules/gsap/dist/ScrambleTextPlugin.min.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 11687,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/node_modules/gsap/dist/gsap.min.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 72779,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/CD1.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 9296756,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/cd-gif_1.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 7584959,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/script.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 8465,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/transition.js",
+      "type": "script",
+      "status": 200,
+      "encoded": 4658,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/interview_p1.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 23451404,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/interview.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 6145149,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/fonts/GTPlanar-Regular.otf",
+      "type": "font",
+      "status": 200,
+      "encoded": 114620,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/green1.jpg",
+      "type": "image",
+      "status": 200,
+      "encoded": 301823,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/green_exhibition.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 3094730,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/merry_christmas.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 13159689,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/RTNpackage.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2397143,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/RTNcard.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 2324394,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/dinamo.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 8963388,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/dinamo.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 634374,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/v1fall2.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 1027548,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/v1fall24.gif",
+      "type": "image",
+      "status": 200,
+      "encoded": 4683133,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/knoll_motion.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 6260584,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/pyiffLOGO.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 505072,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/allcaps_1.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 1370060,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/nike_motion.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 36050320,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/jewelry.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 56637080,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/VG_logo_morph.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 8306672,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/works_home/MerrymotionS.mp4",
+      "type": "media",
+      "status": 200,
+      "encoded": 77068294,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/cursor_unavailable.png",
+      "type": "image",
+      "status": 200,
+      "encoded": 952,
+      "fromCache": false
+    },
+    {
+      "url": "http://127.0.0.1:8080/assets/meta/favicon2.png",
+      "type": "other",
+      "status": 200,
+      "encoded": 911,
+      "fromCache": false
+    }
+  ]
+}

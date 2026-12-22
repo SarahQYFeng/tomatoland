@@ -1,0 +1,49 @@
+---
+interface MediaItem {
+  tag: string;
+  src: string;
+  class: string;
+  alt: string;
+}
+
+interface Props {
+  card: {
+    classes: string[];
+    href: string;
+    description: string;
+    media: MediaItem[];
+  };
+}
+
+const { card } = Astro.props;
+const className = card.classes.join(' ');
+---
+<div class={className} data-description={card.description}>
+  {card.href ? (
+    <a href={card.href}>
+      {card.media.map((item) =>
+        item.tag === 'video' ? (
+          <video class={item.class} data-src={item.src} autoplay loop muted preload="none">
+            Your browser does not support the video tag.
+          </video>
+        ) : item.class === 'gif' ? (
+          <img class={item.class} data-src={item.src} alt={item.alt} />
+        ) : (
+          <img class={item.class} src={item.src} alt={item.alt} />
+        ),
+      )}
+    </a>
+  ) : (
+    card.media.map((item) =>
+      item.tag === 'video' ? (
+        <video class={item.class} data-src={item.src} autoplay loop muted preload="none">
+          Your browser does not support the video tag.
+        </video>
+      ) : item.class === 'gif' ? (
+        <img class={item.class} data-src={item.src} alt={item.alt} />
+      ) : (
+        <img class={item.class} src={item.src} alt={item.alt} />
+      ),
+    )
+  )}
+</div>

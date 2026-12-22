@@ -1,0 +1,18 @@
+---
+interface Props {
+  footer?: string;
+}
+const { footer = '' } = Astro.props;
+---
+{footer ? (
+  <div class="text-footer">
+    <p class="info">{footer}</p>
+  </div>
+) : null}
+
+<p><br /></p>
+
+<a href="../../index.html" id="top-button">
+  <img class="png-default" src="../../assets/meta/home.png" alt="Home Button" />
+  <img class="png-hover" src="../../assets/meta/home_hover.png" alt="Home Button Hover" />
+</a>

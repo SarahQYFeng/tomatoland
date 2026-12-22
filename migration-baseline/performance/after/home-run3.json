@@ -1,0 +1,33 @@
+{
+  "page": "home",
+  "run": 3,
+  "overlayMs": 688,
+  "wallMs": 5949,
+  "metrics": {
+    "lcp": 448,
+    "cls": 0.000012148424104080935,
+    "overlayOpacity": "0",
+    "heroVisible": true
+  },
+  "requestCount": 26,
+  "mediaRequestCount": 16,
+  "mediaTransferBytes": 67015189,
+  "mediaUrls": [
+    "/assets/meta/title-grey.png",
+    "/assets/meta/title-hover.png",
+    "/assets/works_home/Knoll.png",
+    "/assets/works_home/skandaBillboard_1.png",
+    "/assets/works_home/allcaps.png",
+    "/assets/works_home/nikeacg.png",
+    "/assets/meta/cursor.png",
+    "/assets/meta/cursor_tomato_cart.png",
+    "/assets/meta/cursor_unavailable.png",
+    "/assets/works_home/fendi_giftbox.png",
+    "/assets/works_home/coverWsleeve.png",
+    "/assets/meta/favicon2.png",
+    "/assets/works_home/pyiffLOGO.mp4",
+    "/assets/works_home/knoll_motion.mp4",
+    "/assets/works_home/nike_motion.mp4",
+    "/assets/works_home/allcaps_1.mp4"
+  ]
+}

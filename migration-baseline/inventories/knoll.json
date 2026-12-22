@@ -1,0 +1,494 @@
+{
+  "source": "works/knoll/index.html",
+  "visible_item_count": 39,
+  "all_item_count": 51,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "motionlogo_w__fvbgm.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Knoll Workplace Research Library",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Brand Identity / Motion Graphics / Website Design / Character Rigging",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Spring 2025",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "This project reimagines the identity of the Knoll Workplace Research Library as a more forward-looking research platform while staying connected to the main Knoll brand. The logo draws from two ideas: the cone of vision, representing designers observing and learning from real environments, and the astrolabe, a symbol of exploration and analytical research. These elements merge to form the “K” mark. A slightly more tech-oriented color palette was introduced to signal innovation, while retaining blue—the complement to Knoll’s signature orange — to maintain a visual link to the parent brand.",
+      "link": "",
+      "index": 26
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 27
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "logoInspiration.png",
+      "alt": "Knoll WRL Concept",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "lightbox2.png",
+      "alt": "Knoll WRL Light Block",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "pattern motion_w_bgm.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "knollLightbox.png",
+      "alt": "Knoll WRL Concept",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "knoll presentation-16.png",
+      "alt": "Knoll WRL Poster",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 33
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "posters.png",
+      "alt": "Knoll WRL Poster",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 34
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "lightbox poster.png",
+      "alt": "Knoll WRL Posters",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 35
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Redesigning the Website",
+      "link": "",
+      "index": 36
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "A key focus of the project was improving the user experience of the website. The original platform contained valuable resources for designers and architects but was difficult to navigate. I reorganized the entire system into three clear categories — Workplace, Research, and Library — to simplify navigation and make content easier to access. This structure allows users to quickly move between spatial references, research materials, and free media assets, turning the site into a more intuitive research platform.",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 38
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "KnollWebsiteMock.png",
+      "alt": "Knoll WRL Assests",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 39
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "KnollWebsite1.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 40
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 41
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Mascot Rigging & Animation",
+      "link": "",
+      "index": 42
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "To make the platform more approachable, I designed a robotic mascot called Knolly to function as an interactive guide. The character was initially generated using the Recraft AI model and then refined through my own design iterations. Inspired by Knoll’s legacy of innovation in design and research, Knolly’s robotic form reflects a forward-looking identity while its playful personality introduces warmth to the modernist brand. I rigged the character and animated it in After Effects so it could guide users through the website experience.",
+      "link": "",
+      "index": 43
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 44
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "assets1.png",
+      "alt": "Knoll WRL Assests",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 45
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "Recraft_Robot.png",
+      "alt": "Character Rigging",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 46
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "Screenshot Rigging.png",
+      "alt": "Character Rigging",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 47
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Tom Wedell",
+      "link": "",
+      "index": 48
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 49
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 50
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 51
+    }
+  ],
+  "hidden_comments": [
+    {
+      "type": "comment",
+      "group": "document",
+      "hidden": true,
+      "text": "<div class=\"text-wrapper\">\n        <p class=\"info\">Knoll Workplace Research Library<br>Spring 2025<br>Branding</p>\n    </div>"
+    },
+    {
+      "type": "comment",
+      "group": "document",
+      "hidden": true,
+      "text": "<div class=\"description\">\n        <p class=\"info\">Knoll invites you to look with, and into the eyes of professional researchers in Knoll Workplace Research Library. This rebrand emphasized Knoll as a “telescope of human oriented design” with the main character “K” in the shape of pinhole imaging.</p>\n    </div>"
+    },
+    {
+      "type": "comment",
+      "group": "detail_container",
+      "hidden": true,
+      "text": "<img class=\"images\" src=\"knoll presentation-13.png\" alt=\"Knoll WRL Billboard\">"
+    }
+  ]
+}

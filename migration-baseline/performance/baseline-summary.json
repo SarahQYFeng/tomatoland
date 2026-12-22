@@ -1,0 +1,274 @@
+{
+  "conditions": {
+    "browser": "Google Chrome 159.0.8154.113 headless",
+    "viewport": "1440x900",
+    "cache": "disabled / cold context",
+    "network": "localhost python http.server, no throttle",
+    "scroll": "none during 5s measurement window",
+    "date": "2026-12-22T19:13:32.539Z"
+  },
+  "summary": {
+    "home": {
+      "overlayMs": 760,
+      "lcp": 564,
+      "cls": 0.000019302514681927298,
+      "mediaRequestCount": 40,
+      "mediaTransferBytes": 310311127
+    },
+    "archive": {
+      "overlayMs": 722,
+      "lcp": 348,
+      "cls": 0.00001542121458118999,
+      "mediaRequestCount": 28,
+      "mediaTransferBytes": 208586825
+    },
+    "gaia": {
+      "overlayMs": 923,
+      "lcp": 1248,
+      "cls": 0.000015018834662208505,
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 48613588
+    },
+    "starlight": {
+      "overlayMs": 833,
+      "lcp": 1264,
+      "cls": 0.000017653811942729768,
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 110037282
+    },
+    "1meter": {
+      "overlayMs": 617,
+      "lcp": 268,
+      "cls": 0.192531947157118,
+      "mediaRequestCount": 68,
+      "mediaTransferBytes": 29331716
+    }
+  },
+  "runs": [
+    {
+      "page": "home",
+      "run": 1,
+      "overlayMs": 735,
+      "metrics": {
+        "lcp": 600,
+        "cls": 0.00002023487064900549,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 40,
+      "mediaTransferBytes": 310311127,
+      "requestCount": 49
+    },
+    {
+      "page": "home",
+      "run": 2,
+      "overlayMs": 760,
+      "metrics": {
+        "lcp": 564,
+        "cls": 0.000019302514681927298,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 40,
+      "mediaTransferBytes": 310311127,
+      "requestCount": 49
+    },
+    {
+      "page": "home",
+      "run": 3,
+      "overlayMs": 846,
+      "metrics": {
+        "lcp": 508,
+        "cls": 0.00001895689996999314,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 40,
+      "mediaTransferBytes": 310311127,
+      "requestCount": 49
+    },
+    {
+      "page": "archive",
+      "run": 1,
+      "overlayMs": 832,
+      "metrics": {
+        "lcp": 552,
+        "cls": 0.000022558727709190673,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 28,
+      "mediaTransferBytes": 208586825,
+      "requestCount": 33
+    },
+    {
+      "page": "archive",
+      "run": 2,
+      "overlayMs": 721,
+      "metrics": {
+        "lcp": 348,
+        "cls": 0.000014162835433813443,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 28,
+      "mediaTransferBytes": 208586825,
+      "requestCount": 33
+    },
+    {
+      "page": "archive",
+      "run": 3,
+      "overlayMs": 722,
+      "metrics": {
+        "lcp": 308,
+        "cls": 0.00001542121458118999,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 28,
+      "mediaTransferBytes": 208586825,
+      "requestCount": 33
+    },
+    {
+      "page": "gaia",
+      "run": 1,
+      "overlayMs": 923,
+      "metrics": {
+        "lcp": 1264,
+        "cls": 0.000017653811942729768,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 48613588,
+      "requestCount": 38
+    },
+    {
+      "page": "gaia",
+      "run": 2,
+      "overlayMs": 922,
+      "metrics": {
+        "lcp": 1248,
+        "cls": 0.000015018834662208505,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 48613588,
+      "requestCount": 38
+    },
+    {
+      "page": "gaia",
+      "run": 3,
+      "overlayMs": 924,
+      "metrics": {
+        "lcp": 1248,
+        "cls": 0.000015018834662208505,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 48613588,
+      "requestCount": 38
+    },
+    {
+      "page": "starlight",
+      "run": 1,
+      "overlayMs": 834,
+      "metrics": {
+        "lcp": 1264,
+        "cls": 0.000017653811942729768,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 110037282,
+      "requestCount": 38
+    },
+    {
+      "page": "starlight",
+      "run": 2,
+      "overlayMs": 833,
+      "metrics": {
+        "lcp": 1276,
+        "cls": 0.000017653811942729768,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 110037282,
+      "requestCount": 38
+    },
+    {
+      "page": "starlight",
+      "run": 3,
+      "overlayMs": 827,
+      "metrics": {
+        "lcp": 1264,
+        "cls": 0.000017653811942729768,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 32,
+      "mediaTransferBytes": 110037282,
+      "requestCount": 38
+    },
+    {
+      "page": "1meter",
+      "run": 1,
+      "overlayMs": 617,
+      "metrics": {
+        "lcp": 268,
+        "cls": 0.192531947157118,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 68,
+      "mediaTransferBytes": 29331716,
+      "requestCount": 105
+    },
+    {
+      "page": "1meter",
+      "run": 2,
+      "overlayMs": 616,
+      "metrics": {
+        "lcp": 280,
+        "cls": 0.1925251386812521,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 68,
+      "mediaTransferBytes": 29331716,
+      "requestCount": 105
+    },
+    {
+      "page": "1meter",
+      "run": 3,
+      "overlayMs": 620,
+      "metrics": {
+        "lcp": 252,
+        "cls": 0.192531947157118,
+        "overlayOpacity": "0",
+        "heroVisible": true,
+        "readyState": "complete"
+      },
+      "mediaRequestCount": 68,
+      "mediaTransferBytes": 29331716,
+      "requestCount": 105
+    }
+  ]
+}

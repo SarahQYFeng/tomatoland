@@ -1,0 +1,59 @@
+---
+import SiteHeader from '../components/SiteHeader.astro';
+import ArchiveCard from '../components/ArchiveCard.astro';
+import cards from '../data/archive-cards.json';
+---
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOMATOLAND</title>
+
+    <meta name="author" content="Sarah Feng" />
+    <meta name="keywords" content="Graphic Design, Portfolio, Web Design" />
+    <meta name="description" content="Hi human, welcome to TOMATOLAND." />
+    <meta property="og:url" content="" />
+    <meta name="og:title" property="og:title" content="Sarah Feng's portfolio" />
+    <meta property="og:description" content="Sarah Feng's portfolio" />
+    <meta property="og:image" content="assets/meta/opengraph.jpg" />
+
+    <link rel="icon" type="image/png" href="assets/meta/favicon2.png" />
+    <link rel="stylesheet" href="archive.css" />
+  </head>
+
+  <body>
+    <SiteHeader active="archive" />
+
+    <!-- 作品格子 -->
+    <div id="container" class="works-container">
+      {cards.map((card) =>
+        card.hiddenComment ? (
+          <Fragment set:html={`<!-- ${card.hiddenComment} -->`} />
+        ) : (
+          <ArchiveCard card={card} />
+        ),
+      )}
+    </div>
+
+    <!-- 固定左下角滚动提示 -->
+    <!-- <div class="scroll-indicator" aria-hidden="true">
+      <div class="fork-container">
+        <img src="assets/meta/fork.svg" alt="" />
+      </div>
+      <div class="tomato-stack">
+        <img class="tomato-head" src="assets/meta/tomato_head.svg" alt="" />
+        <img class="tomato-body" src="assets/meta/tomato_body.svg" alt="" />
+      </div>
+    </div> -->
+
+    <!-- description-area 已移入 site-header -->
+
+    <!-- 番茄雨 -->
+    <div id="rain-container"></div>
+
+    <script is:inline src="archive.js"></script>
+    <script is:inline src="work-media.js"></script>
+    <script is:inline src="transition.js"></script>
+  </body>
+</html>

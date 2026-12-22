@@ -1,0 +1,444 @@
+[
+  {
+    "index": 1,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/knoll/index.html",
+    "description": "<span class='desc-title'>Knoll Workplace Research Library</span><br>A forward-looking rebrand for Knoll that aligns with its research-driven philosophy while introducing a UX platform, and animated guide character.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/Knoll.png",
+        "class": "static",
+        "alt": "Identity"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/knoll_motion.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/pyiff/index.html",
+    "description": "<span class='desc-title'>Pingyao International Film Festival</span><br>A rebrand and anti-screen-recording campaign translating Pingyao’s historical culture into a contemporary film festival identity.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/skandaBillboard_1.png",
+        "class": "static",
+        "alt": "Billboard design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/pyiffLOGO.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "page": "home",
+    "classes": [
+      "tomato_work"
+    ],
+    "clickable": true,
+    "href": "works/allcaps/index.html",
+    "description": "<span class='desc-title'>ALL CAPS</span><br>A caps-only shopping platform solving the problem of poor cap fit through head-scan measurements and layered product information.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/allcaps.png",
+        "class": "static",
+        "alt": "APP design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/allcaps_1.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "https://u-d-l.com/en/work/acg-chongli168-2025/",
+    "description": "<span class='desc-title'>NIKE ACG x ULTRA-TRAIL CHONGLI</span><br>Internship project @UDL. I contributed to the design of an event visual system applied across promotional motions and merchandise.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/nikeacg.png",
+        "class": "static",
+        "alt": "Icon design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/nike_motion.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "page": "home",
+    "classes": [
+      "not_available_work"
+    ],
+    "clickable": false,
+    "href": "",
+    "description": "<span class='desc-title'>Fendi x Zhou Yue</span><br>Internship project @UDL. A packaging and booklet design for a collaborative Mid-Autumn gift box between Fendi and ceramic artist Zhou Yue.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/fendi_giftbox.png",
+        "class": "static",
+        "alt": "Gift box design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/fendi_giftbox2.png",
+        "class": "gif",
+        "alt": "Gift box design"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/pingyao/index.html",
+    "description": "<span class='desc-title'>Pingyao Ancient City</span><br>A rebrand for Pingyao Ancient City, translating its historic urban fabric and architectural heritage into a contemporary visual identity.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/coverWsleeve.png",
+        "class": "static",
+        "alt": "Book cover design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/chn.png",
+        "class": "gif",
+        "alt": "Book Design"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/Ignorant/index.html",
+    "description": "<span class='desc-title'>Ignorant 404</span><br>A fictional magazine that explores critical perspectives on the digital world, encouraging readers to remain sober amid the rise of technologies.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/TOC.png",
+        "class": "static",
+        "alt": "fictional magazine & website design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/ignorant.gif",
+        "class": "gif",
+        "alt": "fictional magazine & website design"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/gaia/index.html",
+    "description": "<span class='desc-title'>Falling Gaia</span><br>A survival game where a scientist stranded on the ruined planet must gather resources and uncover the stories of a once-thriving civilization.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/falling_gaia.png",
+        "class": "static",
+        "alt": "Indie game design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/falling_gaia_home.png",
+        "class": "gif",
+        "alt": "Indie game design gif"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/starlight/index.html",
+    "description": "<span class='desc-title'>Starlight Jewelry Shop</span><br>A simulation game where players run a small jewelry shop, gather luminous gems, and uncover encounters that may influence humanity’s future.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/jewelry.png",
+        "class": "static",
+        "alt": "Indie game design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/jewelry.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/vocalGroups/index.html",
+    "description": "<span class='desc-title'>vocal group hall of fame</span><br>A rebrand for the vocal group hof that visualizes vocal power through the imagery of a shattered glass goblet.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/VGcity billboard.png",
+        "class": "static",
+        "alt": "Billboard design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/VG_logo_morph.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/CD/index.html",
+    "description": "<span class='desc-title'>Fantome</span><br>A CD package design for Hikaru Utada’s album Fantôme, translating the album’s themes of silence, loss, and renewal into a visual form.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/CD1.png",
+        "class": "static",
+        "alt": "package design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/cd-gif_1.gif",
+        "class": "gif",
+        "alt": "package design gif"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/interview/index.html",
+    "description": "<span class='desc-title'>Interview: Muon</span><br>An interview with Muon Studio, featuring a custom typeface inspired by the cosmic particle that reflects the studio’s experimental visual philosophy.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/interview_p1.png",
+        "class": "static",
+        "alt": "publication design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/interview.gif",
+        "class": "gif",
+        "alt": "publication design"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/greentopia/index.html",
+    "description": "<span class='desc-title'>GREENTOPIA</span><br>A group exhibition that critiques the western greenhouse as a curated “utopia” of exoticized nature.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/green1.jpg",
+        "class": "static",
+        "alt": "exhibition design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/green_exhibition.png",
+        "class": "gif",
+        "alt": "publication design"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/Merry/index.html",
+    "description": "<span class='desc-title'>“Merry Christmas, Mr. Lawrence!”</span><br>A publication and website exploring the ideas of cover, resampling, and homage through layered dialogues.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/merry_christmas.png",
+        "class": "static",
+        "alt": "book & website design"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/MerrymotionS.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "page": "home",
+    "classes": [
+      "not_available_work"
+    ],
+    "clickable": false,
+    "href": "",
+    "description": "<span class='desc-title'>Round Table Night</span><br>A role-playing board game where players trade “experience” cards through character-based interactions in the setting of an art school.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/RTNpackage.png",
+        "class": "static",
+        "alt": "Board game design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/RTNcard.png",
+        "class": "gif",
+        "alt": "Board game design"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "works/dinamo/index.html",
+    "description": "<span class='desc-title'>ABC Dinamo</span><br>A type specimen exploring the potentiality of bringing a digital typeface to print, using evidence bags to play with the idea of a “specimen”.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/dinamo.png",
+        "class": "static",
+        "alt": "type specimen design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/dinamo.gif",
+        "class": "gif",
+        "alt": "type specimen design"
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "page": "home",
+    "classes": [
+      "work"
+    ],
+    "clickable": true,
+    "href": "https://volume-1.org/V-1-FULL-ARCHIVE",
+    "description": "<span class='desc-title'>v.1 fall 24</span><br>A publication design for v.1, developed through a process that explores what we see between observation, imagination, and shifting social landscapes.",
+    "style": "",
+    "hover_cursor": false,
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/v1fall2.png",
+        "class": "static",
+        "alt": "publication design"
+      },
+      {
+        "tag": "img",
+        "src": "assets/works_home/v1fall24.gif",
+        "class": "gif",
+        "alt": "publication design"
+      }
+    ]
+  }
+]

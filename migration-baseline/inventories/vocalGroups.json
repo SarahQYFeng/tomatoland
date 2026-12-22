@@ -1,0 +1,433 @@
+{
+  "source": "works/vocalGroups/index.html",
+  "visible_item_count": 32,
+  "all_item_count": 46,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "logo motion ver3.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "vocal group hall of fame",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Brand Identity / Motion Graphics / Creative Coding",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Fall 2025",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "The Vocal Group Hall of Fame rebrand draws inspiration from the thrilling moment when a voice shatters a glass goblet — transforming vocal power into a visual identity that brings playfulness and jazzy energy into an honored space.",
+      "link": "",
+      "index": 26
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 27
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "city billboard.png",
+      "alt": "Billboard design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "poster board.png",
+      "alt": "Poster design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "vinyls.png",
+      "alt": "Vinyl Record design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "socialmedia3inarow.png",
+      "alt": "Social media post design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "poster_environment.png",
+      "alt": "Poster design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "logo_itterations.png",
+      "alt": "logo iterations",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 33
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "logo_sketch-09.png",
+      "alt": "logo sketches",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 34
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "logo_sketch-08.png",
+      "alt": "logo sketches",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 35
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Engagement Project",
+      "link": "",
+      "index": 36
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "As part of the rebrand, I designed an interactive experience that invites audiences to try shattering a glass with their voices. By enabling the microphone and camera, users can challenge friends to hit high notes together. Once a certain vocal level is reached, the virtual glass breaks and participants unlock the ability to form their own vocal group.",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 38
+    },
+    {
+      "type": "link-open",
+      "group": "detail_container",
+      "href": "https://sarahqyfeng.github.io/vghof/",
+      "class": "",
+      "style": "",
+      "index": 39
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "engagement.mp4",
+      "class": "myVideo",
+      "style": "width: 100%; height: auto; cursor: url('../../assets/meta/cursor_hover.png') 16 16, auto",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "https://sarahqyfeng.github.io/vghof/",
+      "index": 40
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "width: 100%; height: auto; cursor: url('../../assets/meta/cursor_hover.png') 16 16, auto",
+      "text": "Your browser does not support the video tag.",
+      "link": "https://sarahqyfeng.github.io/vghof/",
+      "index": 41
+    },
+    {
+      "type": "link-close",
+      "group": "detail_container",
+      "href": "https://sarahqyfeng.github.io/vghof/",
+      "index": 42
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Richard Rose",
+      "link": "",
+      "index": 43
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 44
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 45
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 46
+    }
+  ],
+  "hidden_comments": [
+    {
+      "type": "comment",
+      "group": "header",
+      "hidden": true,
+      "text": "<div class=\"header-info\">\n            <p class=\"info\">Vocal Group Hall of Fame<br>Fall 2025<br>Branding</p>\n        </div>"
+    },
+    {
+      "type": "comment",
+      "group": "document",
+      "hidden": true,
+      "text": "<div class=\"description\">\n        <p class=\"info\">The Vocal Group Hall of Fame rebrand draws inspiration from the thrilling moment when a voice shatters a glass goblet—transforming vocal power into a visual identity that brings playfulness and jazzy energy into an honored space.</p>\n    </div>"
+    }
+  ]
+}

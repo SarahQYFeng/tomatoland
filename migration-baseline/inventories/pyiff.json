@@ -1,0 +1,440 @@
+{
+  "source": "works/pyiff/index.html",
+  "visible_item_count": 34,
+  "all_item_count": 48,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "P5_PYIFF_UIelements.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Pingyao International Film Festival",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Brand Identity / Motion Graphics / Website Design",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Fall 2025",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "This project reimagines the visual identity of the Pingyao International Film Festival while addressing the issue of screen recording in cinemas. Inspired by the festival’s unique setting in Pingyao Ancient City, a UNESCO World Heritage site, the design draws from local cultural elements to bridge tradition and contemporary film culture. The logo references the brick patterns of the ancient city walls while adopting the proportions of a movie screen. A key visual motif—derived from the watchful eyes of Buddhist statues—forms the basis of a campaign that subtly deters illegal recording by suggesting that “someone is always watching.”",
+      "link": "",
+      "index": 26
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 27
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "colorScheme.png",
+      "alt": "color scheme",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "billboard2.png",
+      "alt": "Billboard design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "assets.png",
+      "alt": "Assets design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "link-open",
+      "group": "detail_container",
+      "href": "https://sarahqyfeng.github.io/pyiff/",
+      "class": "",
+      "style": "",
+      "index": 31
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "pyiff_websiteMock.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "https://sarahqyfeng.github.io/pyiff/",
+      "index": 32
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "https://sarahqyfeng.github.io/pyiff/",
+      "index": 33
+    },
+    {
+      "type": "link-close",
+      "group": "detail_container",
+      "href": "https://sarahqyfeng.github.io/pyiff/",
+      "index": 34
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "billboard1.png",
+      "alt": "Billboard design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 35
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "totebag.png",
+      "alt": "Totebag design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 36
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "billboardH.png",
+      "alt": "Billboard design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Engagement Project: Breeze of Pingyao",
+      "link": "",
+      "index": 38
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "I designed a series of warning signages applied across different materials throughout the cinema spaces, creating a consistent visual system that warns against screen recording. In addition, I developed a coffee cart stationed outside the theaters, serving a limited-edition drink inspired by Shanxi vinegar. This playful intervention connects the festival with local culture while offering visitors a memorable experience beyond the screening rooms.",
+      "link": "",
+      "index": 39
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 40
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "road signs.png",
+      "alt": "Road signs design",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 41
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "engagement.png",
+      "alt": "Engagement project",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 42
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "eyes_sketch-15.png",
+      "alt": "sketches",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 43
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "logo_sketch.png",
+      "alt": "logo sketches",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 44
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Advised by Richard Rose & Gabriel Drozdov",
+      "link": "",
+      "index": 45
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 46
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 47
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 48
+    }
+  ],
+  "hidden_comments": []
+}

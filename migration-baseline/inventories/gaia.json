@@ -1,0 +1,558 @@
+{
+  "source": "works/gaia/index.html",
+  "visible_item_count": 46,
+  "all_item_count": 58,
+  "items": [
+    {
+      "type": "text",
+      "group": "document",
+      "tag": "title",
+      "class": "",
+      "style": "",
+      "text": "TOMATOLAND",
+      "link": "",
+      "index": 1
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../index.html",
+      "class": "",
+      "style": "",
+      "index": 2
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-grey.png",
+      "alt": "Sarah Feng",
+      "class": "defalt",
+      "style": "",
+      "link": "../../index.html",
+      "index": 3
+    },
+    {
+      "type": "image",
+      "group": "header",
+      "src": "../../assets/meta/title-hover.png",
+      "alt": "Sarah Feng",
+      "class": "hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 4
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../index.html",
+      "index": 5
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../about.html",
+      "class": "",
+      "style": "",
+      "index": 6
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "About",
+      "link": "../../about.html",
+      "index": 7
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../about.html",
+      "index": 8
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "../../archive.html",
+      "class": "",
+      "style": "",
+      "index": 9
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Archive",
+      "link": "../../archive.html",
+      "index": 10
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "../../archive.html",
+      "index": 11
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "class": "",
+      "style": "",
+      "index": 12
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Email",
+      "link": "mailto:sarahfengqy@gmail.com",
+      "index": 13
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "mailto:sarahfengqy@gmail.com",
+      "index": 14
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "class": "",
+      "style": "",
+      "index": 15
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "LinkedIn",
+      "link": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 16
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.linkedin.com/in/sarah-feng-0a6789269/",
+      "index": 17
+    },
+    {
+      "type": "link-open",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "class": "",
+      "style": "",
+      "index": 18
+    },
+    {
+      "type": "text",
+      "group": "header",
+      "tag": "a",
+      "class": "",
+      "style": "",
+      "text": "Instagram",
+      "link": "https://www.instagram.com/sarahqianyin/",
+      "index": 19
+    },
+    {
+      "type": "link-close",
+      "group": "header",
+      "href": "https://www.instagram.com/sarahqianyin/",
+      "index": 20
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "titlepage.png",
+      "alt": "Game title page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 21
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Falling Gaia",
+      "link": "",
+      "index": 22
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Game Development / UIUX / Motion Graphics / Godot / Music Composition",
+      "link": "",
+      "index": 23
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Spring 2026",
+      "link": "",
+      "index": 24
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "The game begins with an emergency crash landing: the ship falls onto Gaia, a once-thriving civilization now reduced to ruins. As a leading scientist from Earth, the player must explore and gather resources for survival in Gaia’s harsh environment — gradually uncovering the forgotten glory and downfall of this deserted world.",
+      "link": "",
+      "index": 25
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 26
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "new_home.png",
+      "alt": "Game home page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 27
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "map1.png",
+      "alt": "Game map page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 28
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "map2.png",
+      "alt": "Game map page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 29
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "combat_me.png",
+      "alt": "Game page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 30
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "combat_enemy.png",
+      "alt": "Game page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 31
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "save.png",
+      "alt": "Game Save & Load page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 32
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Game Loop",
+      "link": "",
+      "index": 33
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "Explore the planet → Gather resources → Organize inventory strategies → Survive encounters → Upgrade gear and repair the ship → Venture deeper into Gaia.",
+      "link": "",
+      "index": 34
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "The core mechanism is structured around survival. Players must continuously acquire survival resources that sustain basic needs, and industrial resources for technology development.There are four catagories of technology: exploration, living, survival and industrial. All represented in card form. Players strategically place cards onto grid-based map according to their functionality.",
+      "link": "",
+      "index": 35
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 36
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "mindmap.jpg",
+      "alt": "Mind Map",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 37
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "sketch.png",
+      "alt": "Initial Sketch",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 38
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "prev_bg.png",
+      "alt": "Sketch",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 39
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "home.png",
+      "alt": "Game home page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 40
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "invention.png",
+      "alt": "Game page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 41
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "sciencetree.png",
+      "alt": "Game page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 42
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "transport.png",
+      "alt": "Game page",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 43
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "project-title",
+      "style": "",
+      "text": "Facing Challenges & Simplifying Design",
+      "link": "",
+      "index": 44
+    },
+    {
+      "type": "text",
+      "group": "project-info",
+      "tag": "p",
+      "class": "",
+      "style": "",
+      "text": "At the current stage of development, we realized that the game had become overly complex, with too many parameters and systems increasing both development difficulty and production time. To address this, we are actively refining and simplifying the gameplay loop, focusing on reducing player learning costs while maintaining the core strategic depth of the grid-based system. Rather than expanding the game through excessive mechanics, we aim to concentrate on the most meaningful systems and ensure that the core loop remains clear, engaging, and sustainable for both players and development.",
+      "link": "",
+      "index": 45
+    },
+    {
+      "type": "break",
+      "group": "detail_container",
+      "tag": "br",
+      "index": 46
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "prev_nav.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 47
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 48
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "prev_3dprint.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 49
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 50
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "motion_screenshot.jpg",
+      "alt": "Motion Progress",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 51
+    },
+    {
+      "type": "video",
+      "group": "detail_container",
+      "src": "now_progress.mp4",
+      "class": "myVideo",
+      "style": "",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "controls": true,
+      "link": "",
+      "index": 52
+    },
+    {
+      "type": "text",
+      "group": "detail_container",
+      "tag": "video",
+      "class": "myVideo",
+      "style": "",
+      "text": "Your browser does not support the video tag.",
+      "link": "",
+      "index": 53
+    },
+    {
+      "type": "image",
+      "group": "detail_container",
+      "src": "playtest.png",
+      "alt": "Playtesting in Progress",
+      "class": "images",
+      "style": "",
+      "link": "",
+      "index": 54
+    },
+    {
+      "type": "text",
+      "group": "text-footer",
+      "tag": "p",
+      "class": "info",
+      "style": "",
+      "text": "Playtesting in Progress...",
+      "link": "",
+      "index": 55
+    },
+    {
+      "type": "break",
+      "group": "document",
+      "tag": "br",
+      "index": 56
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home.png",
+      "alt": "Home Button",
+      "class": "png-default",
+      "style": "",
+      "link": "../../index.html",
+      "index": 57
+    },
+    {
+      "type": "image",
+      "group": "top-button",
+      "src": "../../assets/meta/home_hover.png",
+      "alt": "Home Button Hover",
+      "class": "png-hover",
+      "style": "",
+      "link": "../../index.html",
+      "index": 58
+    }
+  ],
+  "hidden_comments": [
+    {
+      "type": "comment",
+      "group": "header",
+      "hidden": true,
+      "text": "<div class=\"header-info\">\n            <p class=\"info\">Falling Gaia<br>Spring 2025<br>Survival Indie Game Development</p>\n        </div>"
+    },
+    {
+      "type": "comment",
+      "group": "document",
+      "hidden": true,
+      "text": "<div class=\"description\">\n        <p class=\"info\">The game begins with an emergency crash landing: the ship falls onto Gaia, a once-thriving civilization now reduced to ruins. As a leading scientist from Earth, the player must explore and gather resources for survival in Gaia’s harsh environment—gradually uncovering the forgotten glory and downfall of this deserted world.</p>\n    </div>"
+    }
+  ]
+}

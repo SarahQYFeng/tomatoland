@@ -1,0 +1,46 @@
+{
+  "preview": "http://127.0.0.1:8081",
+  "date": "2026-12-22",
+  "checks": [
+    {
+      "action": "open /index.html",
+      "result": "overlay dismissed, 17 cards visible, first preview videos received src after entering viewport"
+    },
+    {
+      "action": "click Archive from homepage",
+      "result": "navigated to /archive.html after typewriter transition"
+    },
+    {
+      "action": "open /archive.html after comment restore",
+      "result": "24 visible cards, hidden Open Call card not shown"
+    },
+    {
+      "action": "click About from archive",
+      "result": "navigated to /about.html, bio and Matter.js present"
+    },
+    {
+      "action": "open and refresh /works/gaia/index.html",
+      "result": "Falling Gaia title image and copy visible"
+    },
+    {
+      "action": "click title on gaia page",
+      "result": "returned to /index.html"
+    },
+    {
+      "action": "open /works/1meter/index.html and scroll to flipbook",
+      "result": "original missing knollLightbox.png still broken; FlipHTML5 book loaded at 1/140"
+    },
+    {
+      "action": "open /works/starlight/index.html",
+      "result": "title image visible; first video playing muted with controls; later videos still on data-src until near viewport"
+    },
+    {
+      "action": "browser back from starlight",
+      "result": "returned to /works/1meter/index.html"
+    },
+    {
+      "action": "open /works/Ignorant/index.html and /works/Merry/index.html",
+      "result": "original titles, first images and footers visible"
+    }
+  ]
+}

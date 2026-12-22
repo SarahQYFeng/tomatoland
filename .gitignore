@@ -1,0 +1,15 @@
+# Dependencies and Astro/build output
+node_modules/
+.astro/
+dist/
+public/
+
+# Local baseline copies and bulky evidence
+migration-baseline/site-copy/
+migration-baseline/screenshots/
+migration-baseline/tools/__pycache__/
+migration-baseline/**/__pycache__/
+
+# System and editor noise
+.DS_Store
+**/.DS_Store
