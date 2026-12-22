@@ -10,6 +10,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parents[1]
+SITE_COPY = OUT / "site-copy"
+BACKUP_COPY = Path("/Users/sarahfeng/Desktop/tomatoland-phase2-preserve-20261222/migration-baseline/site-copy")
+
+
+def source_root() -> Path:
+    for candidate in (SITE_COPY, BACKUP_COPY, ROOT):
+        if (candidate / "index.html").exists() and (candidate / "works").exists():
+            return candidate
+    raise FileNotFoundError(
+        "Frozen pre-migration HTML is missing. Restore it from the Phase 2 backup or commit 87fd9e1."
+    )
 WORKS = [
     "gaia",
     "starlight",
@@ -311,8 +322,9 @@ def main() -> None:
     (OUT / "inventories").mkdir(parents=True, exist_ok=True)
     (OUT / "cards").mkdir(parents=True, exist_ok=True)
     summary = []
+    html_root = source_root()
     for name in WORKS:
-        inventory = parse_page(ROOT / "works" / name / "index.html")
+        inventory = parse_page(html_root / "works" / name / "index.html")
         (OUT / "inventories" / f"{name}.json").write_text(
             json.dumps(inventory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
@@ -326,8 +338,8 @@ def main() -> None:
             }
         )
 
-    home_cards = extract_cards(ROOT / "index.html", "home")
-    archive_cards = extract_cards(ROOT / "archive.html", "archive")
+    home_cards = extract_cards(html_root / "index.html", "home")
+    archive_cards = extract_cards(html_root / "archive.html", "archive")
     (OUT / "cards" / "home.json").write_text(json.dumps(home_cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "cards" / "archive.json").write_text(
         json.dumps(archive_cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
