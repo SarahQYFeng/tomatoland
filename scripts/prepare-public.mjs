@@ -57,7 +57,7 @@ for (const file of [
   copyFile(path.join(ROOT, file), path.join(PUBLIC, file));
 }
 
-for (const file of ['style.css', 'transition.js', 'work-media.js', 'home-media.js']) {
+for (const file of ['style.css', 'work.css', 'transition.js', 'work-media.js', 'home-media.js']) {
   const migrated = path.join(ROOT, 'site-assets', file);
   if (fs.existsSync(migrated)) {
     copyFile(migrated, path.join(PUBLIC, file));
@@ -86,7 +86,7 @@ for (const work of WORKS) {
     const from = path.join(srcDir, entry);
     const to = path.join(destDir, entry);
     if (migrated && (entry === 'index.html' || entry === 'style.css' || entry === 'script.js')) {
-      if (entry === 'style.css' || entry === 'script.js') {
+      if (entry === 'script.js') {
         copyFile(from, to);
       }
       continue;

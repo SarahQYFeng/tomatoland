@@ -4,11 +4,32 @@ import WorkChrome from '../components/WorkChrome.astro';
 
 interface Props {
   footer: string;
+  titleWeight?: 'black' | 'regular';
+  stackMobile?: boolean;
+  pageClass?: string;
 }
 
-const { footer } = Astro.props;
+const {
+  footer,
+  titleWeight = 'black',
+  stackMobile = false,
+  pageClass = '',
+} = Astro.props;
+
+const bodyClass = [
+  titleWeight === 'regular' ? 'work-title-regular' : '',
+  stackMobile ? 'work-stack-mobile' : '',
+  pageClass,
+]
+  .filter(Boolean)
+  .join(' ');
 ---
-<BaseLayout base="../../" stylesheet="style.css" transitionSrc="../../transition.js">
+<BaseLayout
+  base="../../"
+  stylesheet="../../work.css"
+  transitionSrc="../../transition.js"
+  bodyClass={bodyClass}
+>
   <slot name="before" />
   <div id="detail_container">
     <slot />

@@ -4,17 +4,21 @@ import SiteHeader from '../components/SiteHeader.astro';
 interface Props {
   base?: string;
   stylesheet: string;
+  extraStylesheets?: string[];
   headerVariant?: 'default' | 'about';
   headerActive?: 'about' | 'archive' | '';
   transitionSrc?: string;
+  bodyClass?: string;
 }
 
 const {
   base = '',
   stylesheet,
+  extraStylesheets = [],
   headerVariant = 'default',
   headerActive = '',
   transitionSrc = `${base}transition.js`,
+  bodyClass = '',
 } = Astro.props;
 ---
 <!DOCTYPE html>
@@ -33,8 +37,11 @@ const {
     <meta property="og:image" content={`${base}assets/meta/opengraph.jpg`} />
     <link rel="icon" type="image/png" href={`${base}assets/meta/favicon2.png`} />
     <link rel="stylesheet" href={stylesheet} />
+    {extraStylesheets.map((href) => (
+      <link rel="stylesheet" href={href} />
+    ))}
   </head>
-  <body>
+  <body class={bodyClass || undefined}>
     <SiteHeader base={base} variant={headerVariant} active={headerActive} />
     <slot />
     <slot name="scripts" />
