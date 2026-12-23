@@ -147,6 +147,12 @@ a:hover { color:blue; font-weight:450; cursor:url('assets/meta/cursor_hover.png'
   transition: .2s ease-in-out;
 }
 
+/* 1meter 预览视频铺满正方形卡片，超出部分裁切，不缩小完整画面 */
+.home-1meter video.gif {
+  object-fit: cover;
+  object-position: center;
+}
+
 /* 其余 hover 效果保持 */
 .work .gif, .not_available_work .gif, .tomato_work .gif { opacity: 0; }
 .work:hover { transform: scale(1.03); }

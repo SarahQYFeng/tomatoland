@@ -1,6 +1,29 @@
 [
   {
     "classes": [
+      "work",
+      "home-1meter"
+    ],
+    "href": "works/1meter/index.html",
+    "description": "<span class='desc-title'>1 Meter Away</span><br>A magazine, immersive exhibition, and interviews exploring the “one-meter distance” in society, beginning with the experience of queuing.",
+    "style": "",
+    "media": [
+      {
+        "tag": "img",
+        "src": "assets/works_home/1meter.png",
+        "class": "static",
+        "alt": "1 Meter Away"
+      },
+      {
+        "tag": "video",
+        "src": "assets/works_home/cover.mp4",
+        "class": "gif",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "classes": [
       "work"
     ],
     "href": "works/knoll/index.html",
